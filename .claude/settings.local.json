@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(yes:*)",
+      "Bash(npx create-next-app:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(npm run dev:*)",
+      "Bash(powershell -Command \"Rename-Item -Path ''C:\\\\Users\\\\crach\\\\OneDrive\\\\Desktop\\\\bredren\\\\app\\\\\\(dashboard\\)'' -NewName ''dashboard''\")",
+      "Bash(powershell -Command:*)",
+      "Bash(npx next dev:*)",
+      "Bash(node -e:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
